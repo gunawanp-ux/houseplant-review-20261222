@@ -1,8 +1,8 @@
 # Your Houseplant Writes Your Performance Review
 
 ![badge](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f.svg)
-![rank](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/gunawanp-ux/houseplant-review-20261222/rank.svg)
-![reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/gunawanp-ux/houseplant-review-20261222/reward.svg)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/gunawanp-ux/houseplant-review-20261222/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/leaderboard)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/gunawanp-ux/houseplant-review-20261222/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
 
 Bounty: https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f
 
